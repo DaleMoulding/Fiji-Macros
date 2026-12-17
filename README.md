@@ -97,6 +97,13 @@ The macro is available here: [BileCanaliculi_Assay_MacroV2.ijm](BileCanaliculi_A
 
 ---
 
+### **GFP localisation in single cells**
+
+In collaboration with Sophie Munnings-Tomes, a macro to measure GFP expression in 3 cellular compartments. Live T-Cells were labelled with CellMask deep Red and ER-Tracker™ Blue-White DPX, to examine localisation of GFP-tagged peptides in mKate +ve cells. Indivudual cells were outlined with a ROI tool in Fiji, then analysed with this macro to give proportion of GFP in Cell Membrane, ER and cytoplasm.
+
+The macro is available here: [GFPinMemb_Er_Cytov002.ijm](GFPinMemb_Er_Cytov002.ijm).
+
+---
 
 ## **ICH Light Microscopy Facility Macro tools**
 
