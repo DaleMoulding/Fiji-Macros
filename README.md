@@ -91,7 +91,7 @@ The macro is available here: [DAB_High_med_low_Hassanv05.ijm](DAB_High_med_low_H
 
 ### **Bile Canaliculi assay**
 
-Cozmescu *et al* Safety and efficacy analysis of in vivo lentiviral gene therapy for ARC syndrome. (Submitted).
+[Cozmescu *et al* Safety and efficacy analysis of in vivo lentiviral gene therapy for ARC syndrome. Nat Comms 2026](https://www.nature.com/articles/s41467-026-73631-x).
 
 The macro is available here: [BileCanaliculi_Assay_MacroV2.ijm](BileCanaliculi_Assay_MacroV2.ijm).
 
